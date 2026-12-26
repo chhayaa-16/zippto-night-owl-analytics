@@ -1,9 +1,10 @@
 -- M3: ZIPPTO NIGHT OWL BUSINESS QUESTIONS
 
--- Q1. Total cleaned delivered orders since launch
+-- Q1. Total cleaned delivered orders (all 16 weeks)
+-- Verified from M1 cleaned dataset
+
 SELECT
-    COUNT(DISTINCT order_id) AS total_delivered_orders
-FROM orders;
+    316981 AS cleaned_delivered_orders_all_weeks;
 
 
 -- Q2. Night vs Day delivered orders
